@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o Rafael 👋
 
-<!--
-**rafaelcoppola/rafaelcoppola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor **PHP Pleno** de Poços de Caldas (MG), com 5 anos e 3 meses de experiência em sistemas web, APIs REST e integrações.
 
-Here are some ideas to get you started:
+**Stack principal:** PHP · Laravel · JavaScript · jQuery · Vue.js · React · MySQL · Docker · AWS/EC2
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Também tenho conhecimento acadêmico em C#/.NET e Python, que estudo por cursos e projetos pessoais.
+
+## Projetos em destaque
+
+- **[clinic_manager](https://github.com/rafaelcoppola/clinic_manager)** — Sistema em produção para administração de procedimentos estéticos, com PHP/Laravel e Vue.js.
+- **[SistemaPedidos](https://github.com/rafaelcoppola/SistemaPedidos)** — Sistema de gerenciamento de pedidos com C#, .NET e ASP.NET Core Web API, com arquitetura em camadas, princípios SOLID, Entity Framework Core e testes automatizados.
+
+## Contato
+
+Aberto a oportunidades como Desenvolvedor PHP Pleno (remoto ou híbrido).
+
+- E-mail: rafael-coppola@hotmail.com
+- LinkedIn: https://www.linkedin.com/in/rafael-iuri-coppola
